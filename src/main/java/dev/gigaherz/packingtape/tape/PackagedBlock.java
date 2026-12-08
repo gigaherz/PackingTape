@@ -86,7 +86,7 @@ public class PackagedBlock extends Block implements EntityBlock
         BlockEntity te = world.getBlockEntity(pos);
         if (te instanceof PackagedBlockEntity packaged)
         {
-            if (!world.isClientSide() && player.isCreative() && !packaged.isEmpty())
+            if (!world.isClientSide() && player.preventsBlockDrops() && !packaged.isEmpty())
             {
                 ItemStack stack = packaged.getPackedStack();
                 ItemEntity itemEntity = new ItemEntity(world, pos.getX(), pos.getY(), pos.getZ(), stack);

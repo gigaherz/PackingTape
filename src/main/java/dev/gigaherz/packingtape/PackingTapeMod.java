@@ -25,9 +25,9 @@ import net.minecraft.world.item.*;
 import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.entity.BlockEntityTypeIds;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
@@ -69,7 +69,7 @@ public class PackingTapeMod
     public static final DeferredBlock<PackagedBlock>
             PACKAGED_BLOCK = BLOCKS.registerBlock("packaged_block", props ->
                     new PackagedBlock(props
-                            .mapColor(MapColor.WOOL).strength(0.5f, 0.5f).sound(SoundType.WOOD)));
+                            .mapColor(MapColor.WOOL).strength(0.5f, 0.5f).sound(BlockSoundSets.WOOD)));
 
     public static final DeferredItem<BlockItem>
             PACKAGED_BLOCK_ITEM = ITEMS.registerItem(PACKAGED_BLOCK.getId().getPath(), props ->
